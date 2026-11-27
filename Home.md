@@ -20,4 +20,4 @@ Navega por las siguientes secciones para conocer a fondo la estructura, requisit
 * **[Arquitectura de Sistemas](https://github.com/Sedec07/SG_mesa_servicio/wiki/Arquitecturas-de-Sistemas-Mesa-de-Servicio-TI)**: Aborda el sistema desde la teoría general de sistemas, definiendo el modelo de flujo transaccional (Entrada - Proceso - Salida) y los roles operativos.
 * **[Arquitectura de Datos](https://github.com/Sedec07/SG_mesa_servicio/wiki/Arquitectura-Datos-SG-Mesa-de-Servicio-TI)**: Documentación sobre la estructura, esquemas y modelo relacional de la base de datos en MariaDB.
 * **[Matriz de Trazabilidad](https://github.com/Sedec07/SG_mesa_servicio/wiki/Matriz-de-trazabilidad-de-requisitos)**: Relaciona y mapea los requerimientos de la norma con los entregables de diseño y código del software.
-# **[Ejecucion de pruebas](https://github.com/Sedec07/SG_mesa_servicio/wiki/Informe_ejecucion_pruebas_SG_Tickets)**:
+* **[Ejecucion de pruebas](https://github.com/Sedec07/SG_mesa_servicio/wiki/Informe_ejecucion_pruebas_SG_Tickets)**:
