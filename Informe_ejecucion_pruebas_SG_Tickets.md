@@ -1,16 +1,49 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body link="#0000FF" vlink="#800080"><div ccp_infra_version="3" ccp_infra_timestamp="1795806427501" ccp_infra_user_hash="148263257" ccp_infra_copy_id="14d6abfe-a5e8-4295-8af4-ebbd7c744e69" data-ccp-timestamp="1795806427501"><meta name="ProgId" content="Excel.Sheet"><meta name="Generator" content="Microsoft Excel 15"><style>table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/yosoy/AppData/Local/Packages/oice_16_974fa576_32c1d314_2e21/AC/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/yosoy/AppData/Local/Packages/oice_16_974fa576_32c1d314_2e21/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .71in .75in .71in;
+	mso-header-margin:.51in;
+	mso-footer-margin:.51in;
+	mso-page-orientation:landscape;}
+.font0
+	{color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:1;}
 tr
 	{mso-height-source:auto;}
 col
 	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
 td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
+	{padding:0px;
 	mso-ignore:padding;
 	color:black;
 	font-size:11.0pt;
@@ -19,98 +52,156 @@ td
 	text-decoration:none;
 	font-family:Calibri, sans-serif;
 	mso-font-charset:1;
+	mso-number-format:General;
 	text-align:general;
 	vertical-align:bottom;
 	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
 	white-space:nowrap;
 	mso-rotate:0;}
-.xl16
+.xl65
 	{background:white;
 	mso-pattern:#FFFFCC none;}
-.xl26
-	{font-size:18.0pt;
-	font-weight:700;
+.xl66
+	{font-weight:700;
+	text-align:center;
+	background:#D9D9D9;
+	mso-pattern:silver none;}
+.xl67
+	{font-weight:700;
+	mso-number-format:"dd\\-mm\\-yyyy";
+	text-align:center;
+	background:#D9D9D9;
+	mso-pattern:silver none;}
+.xl68
+	{color:white;
+	font-size:10.0pt;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#1F497D;
+	mso-pattern:#003366 none;
+	white-space:normal;}
+.xl69
+	{font-size:10.0pt;
+	mso-number-format:"dd\\-mm\\-yyyy";
+	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:#FFFFCC none;}
-.xl27
+.xl70
+	{font-size:10.0pt;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:#FFFFCC none;}
+.xl71
+	{font-size:10.0pt;
+	mso-number-format:"0\.0%";
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	background:white;
+	mso-pattern:#FFFFCC none;}
+.xl72
+	{font-size:10.0pt;
+	mso-number-format:"0\.0%";
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:#FFFFCC none;}
+.xl73
+	{font-size:10.0pt;
+	mso-number-format:Fixed;
+	border:.5pt solid windowtext;
+	background:white;
+	mso-pattern:#FFFFCC none;}
+.xl74
+	{mso-number-format:"0\.0";}
+.xl75
 	{color:#1F497D;
 	font-size:16.0pt;
 	font-weight:700;
-	background:white;
-	mso-pattern:#FFFFCC none;}
-.xl28
-	{font-weight:700;
-	background:white;
-	mso-pattern:#FFFFCC none;}
-.xl29
+	text-align:center;
+	background:#D9D9D9;
+	mso-pattern:silver none;}
+.xl76
+	{border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl77
 	{color:white;
-	border:.5pt solid windowtext;
+	font-size:10.0pt;
+	text-align:center;
+	vertical-align:middle;
 	background:#1F497D;
-	mso-pattern:#003366 none;}
-.xl30
-	{text-align:left;
+	mso-pattern:#003366 none;
+	white-space:normal;}
+.xl78
+	{font-size:18.0pt;
+	font-weight:700;
+	text-align:center;
+	background:#D9D9D9;
+	mso-pattern:silver none;}
+.xl79
+	{font-size:10.0pt;
 	vertical-align:top;
 	border:.5pt solid windowtext;
 	background:white;
 	mso-pattern:#FFFFCC none;
 	white-space:normal;}
-.xl42
-	{color:white;
-	text-align:center;
-	border-top:.5pt solid windowtext;
+.xl80
+	{border-top:.5pt solid windowtext;
 	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl81
+	{color:white;
+	font-size:10.0pt;
+	text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
 	border-left:.5pt solid windowtext;
 	background:#1F497D;
-	mso-pattern:#003366 none;}
-.xl43
-	{color:white;
-	text-align:center;
-	border-top:.5pt solid windowtext;
+	mso-pattern:#003366 none;
+	white-space:normal;}
+.xl82
+	{border-top:none;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl83
+	{border-top:none;
 	border-right:.5pt solid windowtext;
 	border-bottom:.5pt solid windowtext;
-	border-left:none;
-	background:#1F497D;
-	mso-pattern:#003366 none;}
+	border-left:none;}
+-->
 </style>
-Modelo de informe de ejecución de pruebas de software |  
--- | --
-  |  
-  |  
-Descripción de la información a completar en cada columna |  
-Columna | Instrucciones
-Código asociado al proyecto | Código del requerimiento o proyecto según la nomenclatura definida por la organización. Este código se usa para identificar todos los documentos asociados y para registrarlo en los sistemas de gestión.
-Nombre del proyecto | Nombre o descripción por lo cual se conoce al requerimiento o proyecto. Suele estar relacionado con la funcionalidad que se está desarrollando.
-Fecha comienzo planificada | Fecha calendario en la cual estaba planificado iniciar las pruebas.
-Fecha de finalización planificada | Fecha calendario en la cual se tiene planificado finalizar las pruebas, considerando el número de casos de prueba total y las metas de casos diaria.
-Casos de prueba (Total) | Cantidad de casos de prueba que están incluidos en el diseño. Representa el número total de casos que ejecutarán los Testers en el período definido para las pruebas.
-Casos planificados | Cantidad de casos de pruebas que deberían estar completados a la fecha según la planificación.
-Casos exitosos | Cantidad de casos reales completados. Esto representa el avance real de las pruebas. Sólo se cuentan los casos que las pruebas fueron superadas sin error, los casos con error no cuentan para el avance.
-% avance planificado | Los casos de prueba planificados divididos entre el total de casos de prueba, dan como resultado el porcentaje de avance que deben tener las pruebas a la fecha de reporte.
-% avance real | Se calcula por medio de la división de los casos exitosos entre el total de casos contemplados en el diseño de pruebas.
-% desviación | La diferencia entre el avance real y el planificado resulta en la desviación. Un número negativo representa que las pruebas están avanzando por debajo de lo esperado.
-Días de desviación | Los días de desviación se calculan multiplicando el porcentaje de desviación por los casos diarios. A su vez los casos diarios se determinan dividiendo el número total de casos entre los días hábiles disponibles para realizar las pruebas.
-Fecha fin pronóstico | Para determinar la fecha fin pronóstico es necesario sumar a la fecha fin planificada los días de desviación.
-Casos con incidencia | Cantidad de casos de prueba ejecutados que presentaron alguna incidencia. Aún después de corregir la incidencia el caso sigue siendo sumado, de esta forma al final se tendrán cuantos casos presentaron incidencias.
-% casos con incidencias | División de los casos que presentaron alguna incidencia entre el total de casos. Representa un índice de la calidad del desarrollo e inclusive se pueden establecer acuerdos de nivel de servicio.
-Situación actual de casos de prueba
-Exitosos | Cantidad de casos de prueba que se encuentran en estado "Exitoso" a la fecha del informe. Son los casos que un Analista de pruebas ha ejecutado y ha sido superado sin error.
-Con defectos | Cantidad de casos de prueba que se encuentran en estado "Fallido" a la fecha del informe. Son los casos que tienen asociados defectos con estatus distintos de cerrado.
-Bloqueados | Cantidad de casos de prueba que se encuentran en estado "Bloqueado" a la fecha del informe. Un caso puede estar bloqueado por ejemplo cuando existe una incidencia identificada en otro caso pero que a su vez impide la ejecución de otros casos.
-Diferidos | Cantidad de casos de prueba que se encuentran en estado "Diferido" a la fecha del informe. Un caso puede ser diferido por distintas razones, una de ellas por ejemplo es la no disponibilidad de un ambiente para un componente especifico.
-Pendientes | Cantidad de casos de prueba que se encuentran en estado "Pendiente" a la fecha del informe. Son los casos que no han sido ejecutados aún.
-Situación actual de defectos
-Reportados | Total de defectos (incidencias) que se han abierto a la fecha de reporte.
-En análisis | Cantidad de defectos que se encuentran en análisis, no han sido aceptados todavía.
-Descartados | Cantidad de defectos descartados porque no aplicaban. Un no aplica ocurre cuando un Tester reporta un defecto que realmente no lo es. Una vez aclarada la situación se registra el defecto como descartado.
-En proceso | Cantidad de defectos que fueron analizados y se encuentran en desarrollo.
-Corregidos | Cantidad de defectos que han sido corregidos. La corrección del defecto implica su cierre.
-Resultados de la jornada
-Casos del día | Casos que se lograron ejecutar como exitosos durante la jornada (fecha de reporte).
-Meta diaria | Casos que se esperan ejecutar cada día. Se puede calcular dividiendo los casos en diseño sobre los días planificados, o cualquier otra forma de estimación definida.
-Observaciones
-Puntos de atención y observaciones | Espacio para que la persona que elabora el reporte haga mención a los aspectos considerados relevantes para la gerencia receptora del informe. Aquí se pueden colocar por ejemplo alertas.  Por ejemplo los tiempos en que los ambientes de pruebas no estén disponibles por fallas en la plataforma pueden registrarse aquí.
+</head>
 
-</div></body></html><!--EndFragment-->
+<body link=blue vlink=purple>
+
+
+Modelo de informe de ejecución de pruebas de software
+--
+ 
+Estatus del   proyecto / Requerimiento: SG-TICKETS - Sistema de Gestión de Mesa de Servicio   de TI
+Fecha del informe: | 26-11-2026 |   |   |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |   |   |   |  
+Fecha   comienzo planificada | Fecha de   finalización planificada | Casos de prueba   (Total) | Casos   planificados | Casos exitosos | % avance   planificado | % avance real | % desviación | Días de   desviación | Fecha fin   pronóstico | Casos con   incidencia | % casos con   incidencias
+09-11-2026 | 20-11-2026 | 25 | 25 | 25 | 100,0% | 100,0% | 0,0% | 0,00 | 20-11-2026 | 3 | 12,0%
+Situación actual de casos de prueba | Situación   actual de defectos | Resultados   de la jornada
+Exitosos | Con   defectos | Bloqueados | Diferidos | Pendientes | Reportados | En   análisis | Descartados | En   proceso | Corregidos | Casos   del día | Meta   diaria
+25 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 4 | 5 | 2,5
+ 
+Puntos de atención y observaciones
+Informe al 26-11-2026. Alcance: pruebas automatizadas con JUnit   4 (NetBeans): unitarias sobre CtrlLogin, CtrlUsuario y CtrlTicket con DAO   simulados; de integración con MariaDB real sobre UsuarioDAO y TicketDAO; de   rendimiento del login y de la creación de tickets; de seguridad del login; y   de estrés de lectura. CP023 se verificó de forma manual.          1. Exitosos (25): CP001–CP025. CP011 valida la técnica de filtrado   (TableRowSorter) sobre una tabla en memoria, no el formulario FrmDashboardAdmin.   CP023: la búsqueda en el código confirma que solo FrmLogin abre   FrmDashboardAdmin (case 1) y que FrmDashboardUsuario y FrmTecnicoTickets no   tienen rutas hacia administración; además se comprobó a mano con una cuenta   de cada rol.          2. Defectos (4, todos corregidos y re-ejecutados en verde): CP014,   crearTicketConBalanceo aceptaba título y descripción vacíos y consumía un   código; CP021, cambiarEstadoTicket permitía modificar un ticket CERRADO;   CP025, MySQLConnection.desconectar() no cerraba la conexión y esta era   static, por lo que al crear unos 35 tickets seguidos MariaDB respondió “Too   many connections”; RNF01 (prueba de seguridad adicional), las contraseñas se   guardaban en texto plano y la comparación no distinguía mayúsculas, ahora se   guardan con hash PBKDF2 con sal.          3. Rendimiento (RNF02, meta menor a 3 s): login con p95 de 87 ms (14 ms   antes del hash) y creación completa de ticket con p95 de 72 ms.          4. Estrés de lectura (login + listado de tickets, 10 a 150 usuarios   simultáneos): sin errores hasta 50 usuarios (p95 máximo 652 ms); con 100, 4   de 600 operaciones fallidas (0,7 %); con 150, 190 de 900 (21 %) con error   “Communications link failure”, cerca del límite de 151 conexiones de MariaDB   (max_connections), aunque los tiempos siguieron bajo 1,5 s. Cada operación   abre su propia conexión, sin pool. Mejora propuesta: pool de conexiones. No   se ejecutó la variante con escritura (creación simultánea de tickets).
+
+
+
 </body>
+
 </html>
